@@ -14,3 +14,4 @@ A list of inspiring data storytelling sites
 
 * https://www.spiegel.de/thema/daten/ and https://github.com/spiegel-data
 * https://www.zeit.de/datenjournalismus
+* https://pudding.cool/
