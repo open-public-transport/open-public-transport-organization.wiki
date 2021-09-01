@@ -1,5 +1,3 @@
-Open Public Transport
-
 ### [Organisation](Organisation)
 
 * the way we work together
