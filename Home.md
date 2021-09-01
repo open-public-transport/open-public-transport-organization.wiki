@@ -17,6 +17,7 @@
 
 ### [Implementation](Implementation)
 
+* infrastructure
 * data analysis
 * web app implementation
 * data storytelling
