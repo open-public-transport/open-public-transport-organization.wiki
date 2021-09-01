@@ -21,3 +21,9 @@
 * data analysis
 * web app implementation
 * data storytelling
+
+### [Communication](Communication)
+
+* social media channels
+* dev log
+* community building
