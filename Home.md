@@ -10,12 +10,12 @@
 * requirements engineering
 * milestone definition
 
-### [Data](Data)
+### [Data](Data) (input)
 
 * raw data retrieval
 * inspiration for visualization
 
-### [Implementation](Implementation)
+### [Implementation](Implementation) (output)
 
 * infrastructure
 * data analysis
