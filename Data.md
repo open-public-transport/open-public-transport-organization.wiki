@@ -2,6 +2,13 @@
 
 * tbd
 
+# Related projects
+
+* https://stadtnavi.de/
+* https://rettedeinennahverkehr.de/
+* http://transport.okfn.org/
+* https://www.verkehrsverbund-warnow.de/service/open-data.html
+
 # Articles
 
 A list of articles and publications around mobility / public transport / traffic turnaround
