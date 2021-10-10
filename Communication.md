@@ -4,6 +4,8 @@
 * Twitter https://twitter.com/opnpblctrnsprt
 * LinkedIn Profiles
   * Sections:
+    * Profile
+      * Add Website openpublictransport.de
     * Berufserfahrung
       * Open Public Transport, seit 01.09.2021, [Co-Founder, Entrepreneur und [Spezialisierung]]
     * Qualifikationen und Auszeichnungen
