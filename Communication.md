@@ -4,12 +4,12 @@
 * Twitter https://twitter.com/opnpblctrnsprt
 * LinkedIn Profiles
   * Sections:
+    * Berufserfahrung
+      * Open Public Transport, seit 01.09.2021, [Co-Founder, Entrepreneur und [Spezialisierung]]
     * Qualifikationen und Auszeichnungen
       * Auszeichnung
         * PrototypeFund, Förderung des Bundesministeriums für Bildung und Forschung, 01.09.2021
       * Organisation
-        * Open Public Transport, seit 01.09.2021, [Co-Founder, Entrepreneur und [Spezialisierung]]
-      * Berufserfahrung
         * Open Public Transport, seit 01.09.2021, [Co-Founder, Entrepreneur und [Spezialisierung]]
       * Project
         * Open Public Transport, seit 01.09.2021, [Co-Founder, Entrepreneur und [Spezialisierung]] -- Dependency "Berufserfahrung"
