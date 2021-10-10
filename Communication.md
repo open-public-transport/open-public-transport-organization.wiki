@@ -23,8 +23,11 @@
 * XING Profiles
   * tbd
 
-* LinkedIn OpenPublicTransport
-  * tbd
+* LinkedIn OpenPublicTransport (Unternehmensseite - quickwin)
+  * Unternehmensseite erstellen
+    * Slogan
+    * Pic
+    * URL
 
 # Dev Log
 
