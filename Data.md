@@ -35,7 +35,7 @@ A list of articles and publications around mobility / public transport / traffic
 * März 2021 https://www.bz-berlin.de/berlin/gruene-wollen-aussenbezirke-besser-an-nahverkehr-anbinden
 * März 2021 https://www.golem.de/news/scheuer-free-now-nutzt-als-erstes-unternehmen-datenraum-mobilitaet-2103-155424.html (Golem)
 * Aug 2021 [Verkehr: Mit dem Auto geht’s fast immer schneller](https://www.zeit.de/mobilitaet/2021-08/oeffentlicher-verkehr-auto-bahn-zeitersparnis-verkehrswende) (Zeit Online)
-* October https://www.spiegel.de/wirtschaft/soziales/oepnv-analyse-der-deutsche-bahn-tochter-ioki-55-millionen-ohne-ausreichenden-nahverkehr-a-11dbab77-9734-464a-a4bc-f30d6c4279ad (Spiegel Online)
+* October 2021 [55 Millionen Menschen offenbar ohne ausreichenden Nahverkehr](https://www.spiegel.de/wirtschaft/soziales/oepnv-analyse-der-deutsche-bahn-tochter-ioki-55-millionen-ohne-ausreichenden-nahverkehr-a-11dbab77-9734-464a-a4bc-f30d6c4279ad) (Spiegel Online)
 
 # Technology
 
