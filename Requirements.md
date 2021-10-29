@@ -36,3 +36,21 @@
 ## September 2021
 
 * tbd
+
+## October 2021
+
+* [Data v1.0.0 Mobility Dashboard](https://github.com/open-public-transport/open-public-transport-data/milestone/1)
+* [Analytics v1.0.0 Mobility Dashboard](https://github.com/open-public-transport/open-public-transport-analytisc/milestone/1)
+* [Web v1.0.0 Mobility Dashboard](https://github.com/open-public-transport/open-public-transport-frontend/milestone/2)
+
+## November 2021
+
+* [Data v1.1.0 Comparison](https://github.com/open-public-transport/open-public-transport-data/milestone/2)
+* [Analytics v1.1.0 Comparison](https://github.com/open-public-transport/open-public-transport-analytisc/milestone/2)
+* [Web v1.1.0 Comparison](https://github.com/open-public-transport/open-public-transport-frontend/milestone/3)
+
+## December 2021
+
+* [Data v1.2.0 City Details](https://github.com/open-public-transport/open-public-transport-data/milestone/3)
+* [Analytics v1.2.0 City Details](https://github.com/open-public-transport/open-public-transport-analytisc/milestone/3)
+* [Web v1.2.0 City Details](https://github.com/open-public-transport/open-public-transport-frontend/milestone/4)
