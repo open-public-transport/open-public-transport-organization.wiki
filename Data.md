@@ -1,10 +1,10 @@
 # Raw Data Retrieval
 
-* tbd
+* https://opendata-esri-de.opendata.arcgis.com/
 
 # People and organizations to talk to
 
-* https://opendata-esri-de.opendata.arcgis.com/
+* tbd
 
 # Related projects
 
