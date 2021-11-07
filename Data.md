@@ -4,7 +4,7 @@
 
 # People and organizations to talk to
 
-* tbd
+* https://opendata-esri-de.opendata.arcgis.com/
 
 # Related projects
 
