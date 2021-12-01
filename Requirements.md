@@ -27,6 +27,10 @@
     * in walking radius of this place there are x bus stations
     * from this place you can travel x km in 15 minutes
 
+# Prototypes
+
+* https://www.figma.com/file/c5AAK3DWjS27nhvzKhVQrE/Open-Public-Transport-Webapp?node-id=16%3A5
+
 # Milestones
 
 ## August 2021
