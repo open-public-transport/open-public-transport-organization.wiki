@@ -27,3 +27,6 @@
 * social media channels
 * dev log
 * community building
+
+### [Post-funding](Post-funding)
+
